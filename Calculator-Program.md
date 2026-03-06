@@ -2,11 +2,17 @@
 ## Aim
 To create a simple calculator program that performs basic arithmetic operations
 ## Algorithm
+
 1.Start the Program.
+
 2.Declare two numbers.
+
 3.Perform addition,subtraction,multiplication,division.
+
 4.Display the results.
+
 5.Stop the program.
+
 
 ## Program code
 ```java
@@ -23,8 +29,12 @@ public class Calculator{
 ```
 
 ## Output
-Addition:15
-Subtraction:5
-Multiplication:50
-division:2
+
+* Addition:15
+
+* Subtraction:5
+
+* Multiplication:50
+
+* division:2
 
