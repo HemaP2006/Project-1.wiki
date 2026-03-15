@@ -21,7 +21,7 @@ To write a Java Program to check whether a number is palindrome
 
 9.Stop the program.
 
-##Program
+## Program
 
 ```java
 class Palindrome{
