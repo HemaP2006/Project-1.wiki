@@ -38,7 +38,8 @@ class Palindrome{
           else
                 System.out.println("Not Palindrome Number");
           }
-}```
+}
+```
 
 ## Output
 Palindrome Number
